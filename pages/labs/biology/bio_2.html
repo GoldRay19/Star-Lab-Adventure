@@ -1,0 +1,92 @@
+<!-- bio_2.html (visual-only, no images) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🔬 Onion Cell Microscope Study</title>
+  <link rel="stylesheet" href="/pages/labs/biology/bio_2.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+  
+
+  <main class="main-content">
+    <header>
+      <h1>🔬 Microscope Lab: Onion Cell Observation</h1>
+      <p>Follow each step to prepare the slide and observe onion cells under the microscope.</p>
+    </header>
+    <div id="sidebar">
+      <a href="/pages/labs/biology/l-m_bio2.html" target="_blank" class="side-btn">📜 Lab Manual</a>
+    </div>
+    <section class="steps">
+      <button id="peelBtn">1️⃣ Peel Onion Skin</button>
+      <button id="placeSlideBtn" disabled>2️⃣ Place on Slide</button>
+      <button id="stainBtn" disabled>3️⃣ Add Iodine Stain</button>
+      <button id="coverBtn" disabled>4️⃣ Place Cover Slip</button>
+      <button id="observeBtn" disabled>5️⃣ Observe Under Microscope</button>
+
+      <div class="procedure">
+        <p id="procedureStatus">Start by peeling the onion skin.</p>
+      </div>
+    </section>
+
+    <section class="lab-area">
+      <div class="slide-stage">
+        <div id="onionSkin" class="layer onion-skin hidden"></div>
+        <div id="stainDrop" class="layer iodine-stain hidden"></div>
+        <div id="coverSlip" class="layer cover-slip hidden"></div>
+        <div id="microscopeView" class="layer microscope-zoom hidden"></div>
+      </div>
+    </section>
+
+    <div class="message" id="messageBox">🧪 Ready to begin slide preparation.</div>
+
+  </main>
+
+  <!-- Audios -->
+  <audio id="peelSound" src="/assets/audio/crush.mp3"></audio>
+  <audio id="stainSound" src="/assets/audio/drop.mp3"></audio>
+  <audio id="coverSound" src="/assets/audio/crush.mp3"></audio>
+  <audio id="viewSound" src="/assets/audio/win.mp3"></audio>
+
+  <!-- Mark Lab as Completed Button -->
+<button id="completeLabBtn" class="complete-btn">
+  <span class="btn-icon">🧅</span>
+  <span class="btn-text">Mark Lab as Completed</span>
+</button>
+
+<!-- Firebase Achievement Logic -->
+<script type="module">
+  import { setupLabCompletion } from "/assets/js/shared/labfirebase.js";
+  setupLabCompletion("onion_cell_observation", "Onion Cell Observation Lab");
+</script>
+
+
+  <script src="/pages/labs/biology/bio_2.js"></script>
+  <script type="module" src="/assets/js/shared/labfirebase.js"></script>
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!-- physics.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics Lab - Starlab Adventure</title>
+  <link rel="stylesheet" href="/pages/labs/physics/physics.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <h1>Physics Experiments</h1>
+    <input type="text" id="search" placeholder="Search experiments..." />
+
+    <div id="experiment-list">
+      <div class="experiment-item" data-experiment="Reflection and Refraction"><a href="/pages/labs/physics/phy1.html">Reflection and Refraction</a></div>
+      <div class="experiment-item" data-experiment="Dispersion of Light"><a href="/pages/labs/physics/phy2.html">Dispersion of Light</a></div>
+    </div>
+  </main>
+
+  <script src="/pages/labs/physics/physics.js"></script>
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>

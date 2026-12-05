@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dispersion of White Light</title>
+  <link rel="stylesheet" href="/pages/labs/physics/phy2.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+    
+    <h1>Virtual Lab: Dispersion of White Light</h1>
+
+
+  <div class="main-container">
+    <div class="controls">
+      <label for="prismType">Prism Material:</label>
+      <select id="prismType">
+        <option value="glass">Glass</option>
+        <option value="diamond">Diamond</option>
+      </select>
+
+      <label for="angleSlider">Angle of Incidence: <span id="angleVal">30</span>°</label>
+      <input type="range" id="angleSlider" min="10" max="80" value="30" />
+
+      <label for="lightType">Light Type:</label>
+      <select id="lightType">
+        <option value="white">White Light</option>
+        <option value="mono">Monochromatic(green)</option>
+        <option value="sunlight">Sunlight</option>
+      </select>
+    </div>
+
+    <div class="canvas-section">
+      <canvas id="dispersionCanvas" width="1200" height="600"></canvas>
+      <div class="info-box">
+        <h3>Ray Info</h3>
+        <div id="rayInfo"></div>
+
+        <h3>Snell's Law</h3>
+        <p id="snellFormula">n₁·sin(θi) = n₂·sin(θt)</p>
+        <p id="snellCalc">1.00·sin(30°) = 1.53·sin(θt)</p>
+      </div>
+    </div>
+
+<!-- Mark Lab as Completed Button -->
+<button id="completeLabBtn" class="complete-btn">
+  <span class="btn-icon">🌈</span>
+  <span class="btn-text">Mark Lab as Completed</span>
+</button>
+
+<!-- Firebase Achievement Logic -->
+<script type="module">
+  import { setupLabCompletion } from "/assets/js/shared/labfirebase.js";
+  setupLabCompletion("dispersion_white_light", "Dispersion of White Light Lab");
+</script>
+
+
+    
+
+  <script src="/pages/labs/physics/phy2.js"></script>
+  <script type="module" src="/assets/js/shared/labfirebase.js"></script>
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>

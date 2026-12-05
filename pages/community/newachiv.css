@@ -1,0 +1,108 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #fff;
+  display: flex;
+  justify-content: center; /* container centered */
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+#totalStreak {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+#monthYear {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+#weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  grid-gap: 6px;
+  justify-content: flex-end; /* slightly shift calendar to right */
+  margin-bottom: 6px;
+}
+
+#weekdays div {
+  font-size: 12px;
+  color: #aaa;
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  grid-gap: 6px;
+  justify-content: flex-end; /* shift calendar slightly right */
+}
+
+.day {
+  width: 40px;
+  height: 40px;
+  background-color: #2c2c2c;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.day.today {
+  border: 2px solid #ffcc00;
+}
+
+.day:hover {
+  transform: scale(1.2);
+  z-index: 10;
+}
+
+.day[data-tooltip]:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  font-size: 12px;
+  color: #fff;
+}
+
+.calendar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* shift calendar & weekdays slightly right */
+  margin: 0 auto; /* center container block horizontally */
+}
+
+#weekdays, #calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  grid-gap: 6px;
+}
+
+#weekdays {
+  margin-bottom: 6px;
+}

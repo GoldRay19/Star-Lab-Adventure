@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eclipse Simulator - StarLab Adventure</title>
+  <link rel="stylesheet" href="/pages/labs/astronomy/astronomy1.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+  
+  <div id="sim-container">
+    <h1>🌗 Solar & Lunar Eclipse Simulation</h1>
+
+    <div id="instruction-box">
+      <h2>Instructions</h2>
+      <p>Welcome to the Eclipse Lab! Use the controls below to simulate the movement of the Earth and Moon. Try to align them to observe solar or lunar eclipses!</p>
+      <ul>
+        <li>▶️ Press "Play" to start the simulation</li>
+        <li>⏸️ Press "Pause" to stop anytime</li>
+        <li>⏭️ Use "Step" to move frame-by-frame</li>
+      </ul>
+    </div>
+
+    <div id="space">
+      <div id="sun"><div class="label">Sun</div></div>
+      <div id="earth"><div class="label">Earth</div></div>
+      <div id="moon"><div class="label">Moon</div></div>
+      <div id="shadow-umbra"></div>
+      <div id="shadow-penumbra"></div>
+    </div>
+
+    <div id="message-box">Simulation running... Try aligning Earth & Moon!</div>
+
+    <div id="controls">
+      <button id="playBtn">▶️ Play</button>
+      <button id="pauseBtn">⏸️ Pause</button>
+      <button id="stepBtn">⏭️ Step</button>
+    </div>
+  </div>
+
+  <!-- Mark Lab as Completed Button -->
+<button id="completeLabBtn" class="complete-btn">
+  <span class="btn-icon">🌑</span>
+  <span class="btn-text">Mark Lab as Completed</span>
+</button>
+
+<!-- Firebase Achievement Logic -->
+<script type="module">
+  import { setupLabCompletion } from "/assets/js/shared/labfirebase.js";
+  setupLabCompletion("eclipse_simulation", "Solar & Lunar Eclipse Simulation");
+</script>
+
+
+  <script src="/pages/labs/astronomy/astronomy1.js"></script>
+  <script type="module" src="/assets/js/shared/labfirebase.js"></script>
+    <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>

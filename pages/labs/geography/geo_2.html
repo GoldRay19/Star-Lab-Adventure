@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latitude & Longitude Explorer | Starlab Adventure</title>
+  <link rel="stylesheet" href="/pages/labs/geography/geo_2.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+  
+
+
+  <main>
+  <h1>🌐 Latitude & Longitude Explorer</h1>
+
+  <div class="sim-area">
+    <div style="position: relative; width: 600px; height: 300px;">
+  <img id="earthMap" 
+       src="/assets/images/map.jpeg" 
+       alt="Earth Map" 
+       width="600" height="300"
+       style="display: block; border-radius: 8px; border: 2px solid #333;">
+
+  <canvas id="overlayCanvas" width="600" height="300"></canvas>
+</div>
+
+
+    <div class="calculation-panel" id="infoBox">
+      <h2>📍 Coordinates</h2>
+      <p><strong>Latitude:</strong> <span id="latVal">-</span></p>
+      <p><strong>Longitude:</strong> <span id="lonVal">-</span></p>
+      <p><strong>Hemisphere:</strong> <span id="hemiVal">-</span></p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <p id="quizPrompt">🎯 Click on map</p>
+  </div>
+</main>
+
+<!-- Mark Lab as Completed Button -->
+<button id="completeLabBtn" class="complete-btn">
+  <span class="btn-icon">🧭</span>
+  <span class="btn-text">Mark Lab as Completed</span>
+</button>
+
+<!-- Firebase Achievement Logic -->
+<script type="module">
+  import { setupLabCompletion } from "/assets/js/shared/labfirebase.js";
+  setupLabCompletion("latitude_longitude_explorer", "Latitude & Longitude Explorer");
+</script>
+
+
+  <script src="/pages/labs/geography/geo_2.js"></script>
+  <script type="module" src="/assets/js/shared/labfirebase.js"></script>
+  
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>

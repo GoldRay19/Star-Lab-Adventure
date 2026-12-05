@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile</title>
+  <link rel="stylesheet" href="/pages/account/profile.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/pages/labs/labs.html">Labs</a></li>
+        <li><a href="/pages/community/achievement.html">Achievements</a></li>
+        <li><a href="/pages/community/explore.html">Explore</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
+        <li><a href="/pages/community/aboutus.html">About</a></li>
+      </ul>
+
+      <div class="nav-actions" id="navActions">
+        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="container">
+    <div id="profileCard">
+      <h1><img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="User Icon" class="profile-icon" /> User Profile</h1>
+
+      <p><strong>Name:</strong> <span id="userName">Loading...</span></p>
+      <p><strong>Email:</strong> <span id="userEmail"></span></p>
+      <p><strong>College:</strong> <span id="userCollege"></span></p>
+      <p><strong>About:</strong> <span id="userAbout"></span></p>
+
+      <button id="editProfileBtn">Edit Profile</button>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <div id="editForm" class="hidden">
+      <h2>Edit Your Profile</h2>
+      <label>Name: <input type="text" id="editName" /></label>
+      <label>College: <input type="text" id="editCollege" /></label>
+      <label>About: <textarea id="editAbout"></textarea></label>
+      <button id="saveProfileBtn">Save</button>
+      <button id="cancelEditBtn">Cancel</button>
+    </div>
+
+    <div id="loginPrompt" class="hidden">
+      <p>Please <a href="/pages/account/login.html">login</a> to view your profile.</p>
+    </div>
+  </div>
+
+  <script type="module" src="/pages/account/profile.js"></script>
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
+</body>
+</html>
+

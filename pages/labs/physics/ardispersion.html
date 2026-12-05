@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dispersion of Light through a Prism</title>
+  <link rel="stylesheet" href="/pages/labs/physics/ardispersion.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.0.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <h1>Dispersion of Light through a Prism</h1>
+
+  <!-- Prism -->
+  <div class="viewer-container">
+    <model-viewer
+      id="prismViewer"
+      src="/assets/models/triangular_prism.glb"
+      alt="Triangular Prism"
+      auto-rotate
+      camera-controls
+      style="width:100%; height:600px; background-color:transparent;">
+    </model-viewer>
+
+    <!-- Overlay for rays -->
+    <canvas id="rayCanvas"></canvas>
+  </div>
+
+  <div class="controls">
+    <button id="toggleDispersion">Toggle Dispersion</button>
+    <button id="toggleRays">Toggle Rays</button>
+  </div>
+
+  <div id="angleInfo" class="info-panel"></div>
+
+
+  <script src="/pages/labs/physics/ardispersion.js"></script>
+</body>
+</html>

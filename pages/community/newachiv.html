@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Streak - StarLab Adventure</title>
+  <link rel="stylesheet" href="/pages/community/newachiv.css">
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <div class="container">
+  <h1>Daily Streak</h1>
+  <div id="totalStreak">Current streak: 0 days</div>
+
+  <!-- Month & Year -->
+  <div id="monthYear"></div>
+
+  <!-- Calendar block -->
+  <div class="calendar-wrapper">
+    <div id="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div>
+      <div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div id="calendar"></div>
+  </div>
+</div>
+
+
+  </div>
+
+  <script src="/pages/community/newachiv.js"></script>
+</body>
+</html>
