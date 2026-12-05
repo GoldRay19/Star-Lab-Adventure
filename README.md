@@ -10,23 +10,34 @@
 
 ---
 
-StarLab Adventure is a web-based learning project that gives students a place to explore science concepts through guided virtual experiments. The project includes labs in physics, chemistry, biology, geography, astronomy, and mathematics.
+StarLab Adventure is a web-based learning project for students and curious explorers. Discover science through guided virtual experiments, interactive activities, and friendly lab guides.
+
+## Meet the lab guides
 
 <p align="center">
-  <img src="assets/images/C1P1.png" width="150" alt="Dr. Nova Spark, a StarLab Adventure guide">
+  <img src="assets/images/C1P1.png" width="135" alt="A science guide character with a tablet">
+  &nbsp;&nbsp;
   <img src="assets/images/C2P1.png" width="115" alt="A friendly robot lab guide">
+  &nbsp;&nbsp;
+  <img src="assets/images/C3P1.png" width="135" alt="A student scientist holding a flask">
 </p>
 
-## Explore
+## Explore StarLab
 
-- **Virtual labs:** Try interactive experiments and visualizations across six subjects.
-- **Lab guides:** Explore with illustrated buddies and an AI assistant.
-- **Science discovery:** Browse astronomy experiences, geography visuals, and daily facts.
-- **Progress:** Sign in to track completed labs, achievements, and streaks.
+- **Physics:** Explore motion, light, forces, and interactive simulations.
+- **Chemistry:** Learn through experiments and visual demonstrations.
+- **Biology:** Discover living systems through guided activities.
+- **Geography:** Explore maps and features of our world.
+- **Astronomy:** Learn about stars, planets, and the solar system.
+- **Mathematics:** Practice concepts with interactive activities.
+- **Lab guides and AI assistant:** Get help as you explore.
+- **Progress and achievements:** Sign in to track completed labs and milestones.
 
-### A glimpse of the geography collection
+### A glimpse of geography
 
-![World map used in the geography learning experience](assets/images/map.jpeg)
+<p align="center">
+  <img src="assets/images/map.jpeg" width="800" alt="World map used in a StarLab geography learning activity">
+</p>
 
 ## Technology
 
@@ -36,7 +47,20 @@ StarLab Adventure is a web-based learning project that gives students a place to
 
 ## Run locally
 
-The site uses Vercel functions for its API routes. Run it with the Vercel CLI (`vercel dev`) and configure the environment variables below in your Vercel project or a local, ignored `.env.local` file.
+You need Node.js and npm. From the repository root:
+
+```bash
+npm install --global vercel
+cp .env.example .env.local
+```
+
+Add your own values to `.env.local`, then start the local Vercel development server:
+
+```bash
+vercel dev
+```
+
+The site uses Vercel functions for its API routes, so use `vercel dev` rather than opening `index.html` directly.
 
 | Variable | Required | Purpose |
 | --- | :---: | --- |
@@ -49,9 +73,26 @@ The site uses Vercel functions for its API routes. Run it with the Vercel CLI (`
 | `FIREBASE_APP_ID` | Yes | Firebase app identifier |
 | `FIREBASE_MEASUREMENT_ID` | No | Optional Firebase Analytics measurement ID |
 
-Never commit populated environment files. [.env.example](.env.example) contains variable names only.
+Never commit `.env.local` or other populated environment files. [.env.example](.env.example) contains variable names only. The Gemini key must stay server-side. The Firebase web API key is public browser configuration; restrict it to your site’s referrers and required Google APIs, and protect data with Firebase Authentication and Security Rules.
 
-**Key handling:** The Gemini key is kept server-side. The Firebase web API key is not a secret: the Firebase browser SDK requires it, so `/api/firebase-config` returns it to browsers using its Vercel environment value. Restrict the key to your production domains and required Google APIs, and protect data with Firebase Authentication and Security Rules.
+## Contributing
+
+Contributions to labs, accessibility, documentation, and bug fixes are welcome. If you’re new to the project, this is a good first contribution path:
+
+1. **Find something to work on.** Check existing [issues](https://github.com/GoldRay19/Star-Lab-Adventure/issues). For a larger feature or behavior change, open an issue first so the scope can be discussed.
+2. **Fork the repository** on GitHub, then clone your fork and create a focused branch:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/Star-Lab-Adventure.git
+   cd Star-Lab-Adventure
+   git switch -c docs/describe-your-change
+   ```
+
+3. **Make and check your change.** Follow the existing HTML, CSS, and JavaScript patterns. Keep page files under the matching `pages/` area and shared files under `assets/`. For UI changes, check the affected page and links in a browser; documentation-only changes do not require local credentials.
+4. **Open a pull request** from your branch to this repository’s `main`. Explain what changed, link the related issue, describe checks you ran, and include screenshots for visible UI changes when practical.
+5. **Keep the contribution safe and focused.** Don’t include credentials, personal data, or unrelated changes. Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution guidelines.
 
 ## Project layout
 
@@ -69,13 +110,9 @@ pages/
   assistant/                 AI assistant
   community/                 About, exploration, and achievements
   games/                     Interactive games
-  labs/                      Lab index, guides, and subject labs
+  labs/                      Guides and subject labs
 index.html                   Home page
 ```
-
-## Contributing
-
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. By participating, please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Security
 
