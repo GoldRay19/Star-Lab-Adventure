@@ -242,8 +242,8 @@ Built with curiosity and care by the StarLab team:
 
 <p>
   <img src="assets/images/esha2.jpg" width="120" alt="Esha Jha" align="left">
-  <strong>Esha Jha — Deployment &amp; GitHub support</strong><br>
-  Esha helped deploy StarLab Adventure and supported the project on GitHub.
+  <strong>Esha Jha — Deployment &amp; GitHub Support Coordinator</strong><br>
+  Contributed to project deployment and repository management, supporting deployment configuration, GitHub workflows, repository maintenance, and deployment troubleshooting. Helped improve project availability, development workflow, and delivery.
 </p>
 <br clear="left">
 

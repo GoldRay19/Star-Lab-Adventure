@@ -431,8 +431,21 @@ a {
   transition: transform 300ms ease;
 }
 
+.portrait-wrap.portrait-contain {
+  background: linear-gradient(140deg, #1d2c50, #293d68);
+}
+
+.portrait-wrap.portrait-contain img {
+  object-fit: contain;
+  object-position: center;
+}
+
 .team-card:hover .portrait-wrap img {
   transform: scale(1.035);
+}
+
+.team-card:hover .portrait-contain img {
+  transform: none;
 }
 
 .team-card-content {
@@ -474,17 +487,6 @@ a {
 .team-card-content a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-
-.contribution-tag {
-  display: inline-block;
-  padding: 5px 11px;
-  border: 1px solid rgba(138, 240, 220, 0.25);
-  border-radius: 999px;
-  background: rgba(138, 240, 220, 0.08);
-  color: #b4f8e9;
-  font-size: 0.79rem;
-  font-weight: 700;
 }
 
 .contact-section {
