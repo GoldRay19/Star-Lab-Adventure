@@ -1,0 +1,37 @@
+name: "💬 Project question"
+description: "Ask a non-security question about using or contributing to Star Lab Adventure."
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Question topic"
+      options:
+        - Getting started / using the project
+        - Understanding a feature
+        - Finding a good first contribution
+        - Development setup
+        - Contribution process / review
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "What would you like to know?"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "What have you tried or reviewed?"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before submitting"
+      options:
+        - label: "I checked the README and existing discussions/issues."
+          required: true
+        - label: "This is not a security vulnerability or a request to share private credentials."
+          required: true
