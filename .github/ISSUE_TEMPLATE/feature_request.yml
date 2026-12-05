@@ -1,0 +1,72 @@
+name: "✨ Feature request"
+description: "Suggest a useful capability or improvement."
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the learner or contributor problem first. A proposed implementation is welcome, but is not required."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or opportunity"
+      description: "What is difficult, missing, or could be better today?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed solution"
+      description: "Explain the experience or capability you would like to see."
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: "Who benefits and how?"
+      placeholder: "Students, educators, maintainers, or contributors ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Project area"
+      options:
+        - Learning experience / navigation
+        - Virtual labs / simulations
+        - Physics
+        - Chemistry
+        - Biology
+        - Geography / Earth science
+        - Astronomy
+        - Mathematics
+        - Games / quizzes
+        - AI assistant
+        - Accessibility / responsive design
+        - Community / profiles / achievements
+        - Developer experience / infrastructure
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives or references considered"
+      description: "Optional examples, sketches, links, or alternative approaches."
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "What would make this complete?"
+      description: "List observable outcomes or acceptance criteria."
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before submitting"
+      options:
+        - label: "I searched existing issues for similar proposals."
+          required: true
+        - label: "This suggestion is relevant to Star Lab Adventure's educational mission."
+          required: true
