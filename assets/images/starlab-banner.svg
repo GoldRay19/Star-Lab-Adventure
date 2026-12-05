@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="120" y1="30" x2="1460" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08152F"/>
+      <stop offset=".55" stop-color="#132858"/>
+      <stop offset="1" stop-color="#38226B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 300 -430 0 1230 250)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36D9D0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#36D9D0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="1110" y1="110" x2="1440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80F0E2"/>
+      <stop offset=".5" stop-color="#488AD7"/>
+      <stop offset="1" stop-color="#8267CE"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="1080" y1="280" x2="1470" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B3FFF3" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#E4D9FF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#72E6E0" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="160" y1="335" x2="720" y2="335" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE9D8"/>
+      <stop offset="1" stop-color="#B4A0FF"/>
+    </linearGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="500" rx="28" fill="url(#sky)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#glow)"/>
+
+  <g fill="#FFF" opacity=".8">
+    <circle cx="92" cy="83" r="2"/><circle cx="185" cy="160" r="1.5"/>
+    <circle cx="315" cy="62" r="2"/><circle cx="442" cy="130" r="1.5"/>
+    <circle cx="560" cy="65" r="2"/><circle cx="705" cy="160" r="1.5"/>
+    <circle cx="850" cy="76" r="2"/><circle cx="1000" cy="128" r="1.5"/>
+    <circle cx="1450" cy="75" r="2"/><circle cx="1510" cy="170" r="1.5"/>
+    <circle cx="88" cy="392" r="1.5"/><circle cx="700" cy="422" r="2"/>
+    <circle cx="910" cy="368" r="1.5"/><circle cx="1510" cy="405" r="2"/>
+  </g>
+  <g stroke="#DDFBFF" stroke-linecap="round" opacity=".72">
+    <path d="M265 98v14m-7-7h14"/>
+    <path d="M760 286v18m-9-9h18"/>
+    <path d="M1015 72v14m-7-7h14"/>
+    <path d="M1470 255v18m-9-9h18"/>
+  </g>
+
+  <path d="M1035 351C1155 176 1352 157 1518 253" stroke="#B8F8EE" stroke-opacity=".22" stroke-width="2" stroke-dasharray="7 12"/>
+  <circle cx="1061" cy="322" r="6" fill="#75E6D7"/>
+  <circle cx="1061" cy="322" r="18" fill="#75E6D7" fill-opacity=".25" filter="url(#softGlow)"/>
+  <circle cx="1490" cy="240" r="7" fill="#D9C9FF"/>
+
+  <g transform="translate(1260 270)">
+    <ellipse rx="230" ry="76" transform="rotate(-17)" stroke="url(#ring)" stroke-width="12"/>
+    <circle r="143" fill="url(#planet)"/>
+    <path d="M-104-61c45-46 118-63 177-40M-125 5c62-39 153-42 233-7M-93 78c54-25 115-27 169-10" stroke="#E3FFFA" stroke-opacity=".26" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="-49" cy="-93" r="12" fill="#DFFFF9" fill-opacity=".7"/>
+  </g>
+  <path d="M1060 309c72-83 160-129 249-136" stroke="#B8F8EE" stroke-opacity=".55" stroke-width="2"/>
+
+  <g transform="translate(900 330)" stroke="#9BEFE2" stroke-width="3" opacity=".72">
+    <path d="m0 0 47-29 44 26 44-27"/>
+    <circle cx="0" cy="0" r="9" fill="#17315F"/>
+    <circle cx="47" cy="-29" r="9" fill="#17315F"/>
+    <circle cx="91" cy="-3" r="9" fill="#17315F"/>
+    <circle cx="135" cy="-30" r="9" fill="#17315F"/>
+  </g>
+
+  <text x="112" y="188" fill="#B5FFF2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">LEARN • EXPLORE • DISCOVER</text>
+  <text x="105" y="270" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">StarLab Adventure</text>
+  <rect x="112" y="307" width="430" height="4" rx="2" fill="url(#accent)"/>
+  <text x="112" y="359" fill="#E4ECFF" font-family="Arial, Helvetica, sans-serif" font-size="25">A universe of hands-on science learning</text>
+  <text x="112" y="404" fill="#BFCBE8" font-family="Arial, Helvetica, sans-serif" font-size="18">Virtual labs · Interactive discoveries · Curious minds</text>
+</svg>

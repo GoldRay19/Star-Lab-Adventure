@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101A43,45:273C83,100:6D5CE7&height=230&section=header&text=StarLab%20Adventure&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Curiosity%20is%20your%20launchpad.%20Explore%2C%20experiment%20%26%20discover.&descAlignY=60&descSize=16" alt="StarLab Adventure — Explore, experiment and discover" width="100%" />
+  <img src="assets/images/starlab-banner.svg" alt="StarLab Adventure — Explore, experiment and discover" width="100%" />
 
   <p><strong>🚀 A universe of interactive science learning for curious minds.</strong></p>
   <p>Explore virtual labs, discover new concepts, play learning activities and get guidance as you learn.</p>
