@@ -1,0 +1,75 @@
+name: "🔬 Educational content or virtual lab"
+description: "Propose or report a science lesson, experiment, simulation, quiz, or learning resource."
+title: "[Learning content]: "
+labels: ["educational-content"]
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: "Topic and learning objective"
+      description: "What subject and concept should learners understand?"
+    validations:
+      required: true
+  - type: dropdown
+    id: subject
+    attributes:
+      label: "Subject"
+      options:
+        - Physics
+        - Chemistry
+        - Biology
+        - Geography / Earth science
+        - Astronomy
+        - Mathematics
+        - Interdisciplinary
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: "Content format"
+      options:
+        - Guided virtual lab / experiment
+        - Interactive simulation
+        - Lesson / explainer
+        - Quiz / educational game
+        - Diagram / visualisation
+        - Science fact / reference
+        - Correction to existing content
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: "Proposed content or correction"
+      description: "Include steps, explanation, expected observations, and relevant page or file if known."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Reliable references"
+      description: "Provide textbooks, educational institutions, scientific papers, or other trustworthy sources. Include URLs and relevant sections."
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: "Safety, age suitability, and accessibility notes"
+      description: "For experiments, identify hazards, required supervision, safe alternatives, and any materials that should not be used. Do not propose unsafe at-home procedures."
+  - type: textarea
+    id: audience
+    attributes:
+      label: "Intended learner level"
+      placeholder: "For example: beginner, middle-school, high-school ..."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Content quality checks"
+      options:
+        - label: "The information is accurate to the best of my knowledge and sources are provided."
+          required: true
+        - label: "I have considered learner safety and age appropriateness."
+          required: true
+        - label: "I have not copied copyrighted material without permission."
+          required: true
