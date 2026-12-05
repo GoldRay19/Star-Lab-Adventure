@@ -239,12 +239,8 @@ Built with curiosity and care by the StarLab team:
 
 - Annsu Choudhary
 - Devanshi Singh
-
-<p>
-  <img src="assets/images/esha2.jpg" width="120" alt="Esha Jha" align="left">
-  <strong>Esha Jha — Deployment &amp; GitHub Support Coordinator</strong><br>
-  Contributed to project deployment and repository management, supporting deployment configuration, GitHub workflows, repository maintenance, and deployment troubleshooting. Helped improve project availability, development workflow, and delivery.
-</p>
+- Esha Jha
+  
 <br clear="left">
 
 <div align="center">
