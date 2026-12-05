@@ -1,26 +1,27 @@
-// about.js
+const menuButton = document.getElementById("hamburger");
+const mobileNav = document.getElementById("mobileNav");
 
-// You can add dynamic animations or transitions here in the future
-console.log("About Us page loaded.");
+if (menuButton && mobileNav) {
+  const setMenuOpen = (isOpen) => {
+    mobileNav.classList.toggle("active", isOpen);
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+  };
 
-document.querySelectorAll('.flip-card').forEach(card => {
-  card.addEventListener('click', () => {
-    card.classList.toggle('flipped');
+  menuButton.addEventListener("click", () => {
+    setMenuOpen(menuButton.getAttribute("aria-expanded") !== "true");
   });
-});
 
+  mobileNav.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest("a")) {
+      setMenuOpen(false);
+    }
+  });
 
-
-function toggleMenu() {
-  document.querySelector(".nav-menu").classList.toggle("show");
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      menuButton.focus();
+    }
+  });
 }
-
-
-document.addEventListener("DOMContentLoaded", () => {
-  const hamburger = document.getElementById("hamburger");
-  const mobileNav = document.getElementById("mobileNav");
-
-  hamburger.addEventListener("click", () => {
-    mobileNav.classList.toggle("active");
-  });
-});

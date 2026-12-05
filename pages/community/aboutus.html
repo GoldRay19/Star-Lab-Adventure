@@ -3,167 +3,163 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us - Starlab Adventure</title>
+  <meta name="description" content="Meet the people and purpose behind StarLab Adventure, an interactive science-learning experience." />
+  <title>About StarLab Adventure</title>
   <link rel="stylesheet" href="/pages/community/aboutus.css" />
   <script defer src="/pages/community/aboutus.js"></script>
 </head>
 <body>
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="/index.html">🔭 StarLab Adventure</a>
 
-  <!-- 🔭 Rough Navbar -->
-  <nav class="navbar">
-    <div class="logo"><a href="/index.html">🔭 StarLab Adventure</a></div>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-controls="mobileNav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-    <!-- Hamburger Icon -->
-    <div class="hamburger" id="hamburger">
-      <i class="fas fa-bars"></i>
-    </div>
-    <div id="mobileNav" class="mobile-nav">
-
-      <ul class="nav-links" id="navLinks">
+    <div class="mobile-nav" id="mobileNav">
+      <ul class="nav-links">
         <li><a href="/pages/labs/labs.html">Labs</a></li>
         <li><a href="/pages/community/achievement.html">Achievements</a></li>
         <li><a href="/pages/community/explore.html">Explore</a></li>
-        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li> <!-- New menu item -->
-        <li><a href="/pages/community/aboutus.html">About</a></li>
+        <li><a href="/pages/labs/guides/labbuddy.html">Guide Lounge</a></li>
+        <li><a href="/pages/community/aboutus.html" aria-current="page">About</a></li>
       </ul>
 
       <div class="nav-actions" id="navActions">
-        <a href="/pages/account/profile.html" class="nav-actions-links"><i class="fas fa-user"></i> Profile</a>
+        <a href="/pages/account/profile.html" class="nav-actions-links">Profile</a>
         <a href="/pages/account/login.html" class="nav-actions-links">Login</a>
-        <a href="/pages/account/signup.html" class="signup-btn">Sign Up</a>
+        <a href="/pages/account/signup.html" class="signup-btn">Sign up</a>
       </div>
     </div>
   </nav>
-  
 
-  <header class="header">
-    <h1><img src="https://img.icons8.com/ios-filled/50/ffffff/rocket.png" alt="rocket" /> Starlab Adventure</h1>
-    <p>Where Curiosity Meets Discovery 🚀</p>
+  <header class="hero">
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+    <div class="hero-content">
+      <p class="eyebrow">A little about our universe</p>
+      <h1>Curiosity is our <span>launchpad.</span></h1>
+      <p class="hero-copy">We’re making science feel less like a lesson to memorize and more like an adventure waiting to be explored.</p>
+      <a class="hero-link" href="#our-mission">Explore our mission <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-planet" aria-hidden="true">
+      <span class="planet-ring"></span>
+      <span class="planet-core"></span>
+      <span class="planet-moon"></span>
+      <span class="planet-star star-one">✦</span>
+      <span class="planet-star star-two">✧</span>
+    </div>
   </header>
 
-  <main class="container">
-    <section class="about">
-      <h2>About Us</h2>
-      <p><strong>Starlab Adventure</strong> is an immersive virtual lab platform designed to empower students
-      with hands-on learning experiences in Physics, Chemistry, Biology, Math, Geography, and more.</p>
-      <p>We aim to connect theory with real-world understanding through visually rich and interactive experiments.</p>
-    </section>
-
-    <section class="features">
-      <h2>🌟 What Makes Us Different?</h2>
-      <ul>
-        <li>Virtual labs across multiple subjects</li>
-        <li>Interactive simulations & experiments</li>
-        <li>Clean, student-friendly design</li>
-        <li>Gamified badges and progress tracking</li>
-        <li>Exploration beyond science</li>
-      </ul>
-    </section>
-
-    <section class="inspiration">
-      <h2>🚀 The Inspiration Behind the Name</h2>
-      <p>The name <strong>"Starlab Adventure"</strong> captures our dream of making learning feel like an exploration — a journey through the universe of knowledge, guided by curiosity and innovation.</p>
-    </section>
-
-    <section class="technologies">
-      <h2>💻 Technologies We Use</h2>
-      <div class="tech-list">
-        <span>Firebase Auth</span>
-        <span>Firestore Database</span>
-        <span>HTML, CSS, JavaScript</span>
-        <span>Tailwind CSS</span>
-        <span>Flask / Python</span>
-        <span>Interactive JS Libraries</span>
+  <main>
+    <section class="mission-section section-wrap" id="our-mission">
+      <div class="section-heading">
+        <p class="eyebrow">Why we’re here</p>
+        <h2>Learning should make you want to ask <span>“what if?”</span></h2>
+      </div>
+      <div class="mission-copy">
+        <p>StarLab Adventure is an interactive learning space for students and curious explorers. We bring science subjects, virtual activities, games, and friendly guides together in one place.</p>
+        <p>Our goal is to help make ideas easier to explore, connect classroom concepts with visual experiences, and encourage learners to follow their questions at their own pace. StarLab is a learning companion—not a replacement for teachers, classrooms, or supervised experiments.</p>
       </div>
     </section>
 
-    <!-- Developer team -->
-    <section class="team">
-  <h2>👨‍🚀 Meet the Developers</h2>
-  <div class="developer-team">
+    <section class="discover-section">
+      <div class="section-wrap">
+        <div class="section-heading centered">
+          <p class="eyebrow">The StarLab experience</p>
+          <h2>One curious mind. <span>Many worlds to explore.</span></h2>
+          <p class="section-intro">Explore a subject, try an activity, and discover where your next question takes you.</p>
+        </div>
 
-    <!-- Annsu's Flip Card -->
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <img src="/assets/images/Annsu profile pic.jpeg" alt="Annsu" />
-          <h3>Annsu Choudhary</h3>
-          <p><strong>Co-Creator & Backend Developer</strong></p>
-          <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
-        </div>
-        <div class="flip-back">
-          <h4>Responsibilities</h4>
-          <ul>
-            <li>Flask Backend & Data Flow</li>
-            <li>Python Logic & Firestore</li>
-            <li>Lab Engine & Sim Logic</li>
-          </ul>
-          <h4>Tech Stack</h4>
-          <p>Python, Flask, Firestore</p>
-          <blockquote>“I don’t just write code — I craft the invisible engines behind exploration.”</blockquote>
-          <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Devanshi's Flip Card -->
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <img src="/assets/images/devanshi profile pic.jpg" alt="Devanshi" />
-          <h3>Devanshi Singh</h3>
-          <p><strong>Co-Creator & Frontend Developer</strong></p>
-          <a href="https://www.linkedin.com/in/devanshi-singh-bb32162b9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
-        </div>
-        <div class="flip-back">
-          <h4>Responsibilities</h4>
-          <ul>
-            <li>UI Design & Layout</li>
-            <li>Firebase Auth Integration</li>
-            <li>Frontend Experience</li>
-          </ul>
-          <h4>Tech Stack</h4>
-          <p>HTML, CSS, JavaScript, Firebase</p>
-          <blockquote>“Education shouldn’t be intimidating. It should feel like an adventure you want to click into.”</blockquote>
-          <a href="https://www.linkedin.com/in/devanshi-singh-bb32162b9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">⚛</span>
+            <h3>Explore six subjects</h3>
+            <p>Travel through physics, chemistry, biology, geography, astronomy, and mathematics.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">🧪</span>
+            <h3>Learn by doing</h3>
+            <p>Discover visual activities, simulations, and games that make ideas easier to engage with.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">✨</span>
+            <h3>Find your guide</h3>
+            <p>Meet friendly lab buddies, explore the Guide Lounge, and get support from the AI assistant.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">🏆</span>
+            <h3>Celebrate progress</h3>
+            <p>Use your profile and achievements to keep track of your learning journey.</p>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Esha's Team Card -->
-    <div class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
-          <h3>Esha Jha</h3>
-        </div>
-        <div class="flip-back">
-          <h4>Team Member</h4>
-          <p>StarLab Adventure</p>
-        </div>
+    <section class="team-section section-wrap" id="team">
+      <div class="section-heading centered">
+        <p class="eyebrow">The people behind the project</p>
+        <h2>Meet the <span>StarLab team</span></h2>
+        <p class="section-intro">A shared curiosity for learning brings this project to life.</p>
       </div>
-    </div>
 
-  </div>
-</section>
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="portrait-wrap">
+            <img src="/assets/images/Annsu%20profile%20pic.jpeg" alt="Annsu Choudhary" />
+          </div>
+          <div class="team-card-content">
+            <p class="team-label">Co-creator</p>
+            <h3>Annsu Choudhary</h3>
+            <p>Contributes to the project's engineering and interactive learning experiences.</p>
+            <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
+        <article class="team-card">
+          <div class="portrait-wrap">
+            <img src="/assets/images/devanshi%20profile%20pic.jpg" alt="Devanshi Singh" />
+          </div>
+          <div class="team-card-content">
+            <p class="team-label">Co-creator</p>
+            <h3>Devanshi Singh</h3>
+            <p>Contributes to the interface and the learner experience across StarLab.</p>
+            <a href="https://www.linkedin.com/in/devanshi-singh-bb32162b9/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
+        <article class="team-card">
+          <div class="portrait-wrap">
+            <img src="/assets/images/esha2.jpg" alt="Esha Jha" />
+          </div>
+          <div class="team-card-content">
+            <p class="team-label">Project contributor</p>
+            <h3>Esha Jha</h3>
+            <p>Helped with StarLab’s deployment and GitHub project support.</p>
+            <span class="contribution-tag">Deployment · GitHub</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <section class="contact">
-      <h2>📬 Want to Connect?</h2>
-      <p>We’d love to hear your feedback or collaborate!</p>
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=starlabadventure@gmail.com&su=Contact%20via%20StarLab%20Adventure" target="_blank">
-  <i class="fas fa-envelope"></i>
-  Contact
-</a>
-
+    <section class="contact-section">
+      <div class="contact-inner">
+        <p class="eyebrow">Keep exploring</p>
+        <h2>Have a question or an idea?</h2>
+        <p>We’d love to hear your feedback and ideas for making learning more engaging.</p>
+        <a class="contact-link" href="mailto:starlabadventure@gmail.com?subject=Hello%20StarLab%20Adventure">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    &copy; 2025 Starlab Adventure. All rights reserved.
+  <footer class="footer">
+    <a href="/index.html">🔭 StarLab Adventure</a>
+    <p>Made with curiosity for the next generation of explorers.</p>
+    <small>© 2025 StarLab Adventure</small>
   </footer>
 
-    <script type="module" src="/assets/js/shared/authNavbar.js"></script>
-
+  <script type="module" src="/assets/js/shared/authNavbar.js"></script>
 </body>
 </html>

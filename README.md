@@ -239,7 +239,13 @@ Built with curiosity and care by the StarLab team:
 
 - Annsu Choudhary
 - Devanshi Singh
-- Esha Jha
+
+<p>
+  <img src="assets/images/esha2.jpg" width="120" alt="Esha Jha" align="left">
+  <strong>Esha Jha — Deployment &amp; GitHub support</strong><br>
+  Esha helped deploy StarLab Adventure and supported the project on GitHub.
+</p>
+<br clear="left">
 
 <div align="center">
 
