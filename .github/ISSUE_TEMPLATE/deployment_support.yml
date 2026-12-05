@@ -1,0 +1,63 @@
+name: "🚀 Deployment or configuration support"
+description: "Report a deployment, build, environment configuration, or integration problem."
+title: "[Deployment]: "
+labels: ["deployment", "support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste API keys, Firebase credentials, tokens, passwords, private keys, or complete secret environment files. Share only variable names and redacted logs. Use private security reporting for suspected exposed credentials.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Where does the problem occur?"
+      options:
+        - Vercel
+        - Local development
+        - GitHub Actions / CI
+        - Firebase / Firestore / Authentication
+        - API / serverless function
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Problem summary"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Build or runtime logs (redacted)"
+      description: "Include the relevant error and surrounding lines. Remove secrets and personal data."
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: "Affected commit or branch"
+      placeholder: "Commit SHA / branch name"
+  - type: input
+    id: deployment
+    attributes:
+      label: "Deployment URL (if public)"
+      description: "Do not share private preview URLs or access tokens."
+  - type: textarea
+    id: config
+    attributes:
+      label: "Relevant configuration"
+      description: "List variable names, runtime versions, build command, output directory, and configuration changes. Never include secret values."
+  - type: textarea
+    id: attempted
+    attributes:
+      label: "Troubleshooting already attempted"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Safety checks"
+      options:
+        - label: "I removed all secret values, credentials, and personal information."
+          required: true
+        - label: "I included the relevant error message and environment details."
+          required: true
