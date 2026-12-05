@@ -21,6 +21,11 @@
   <p><em>Participating in Elite Coder Winter of Code 2027</em></p>
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/GoldRay19/Star-Lab-Adventure/main/assets/images/C1P1.png" alt="StarLab Adventure explorer character artwork" width="320" />
+  <p><strong>Meet the explorers of StarLab — your companions on a journey through science.</strong></p>
+</div>
+
 ---
 
 ## 🌌 What is StarLab Adventure?
