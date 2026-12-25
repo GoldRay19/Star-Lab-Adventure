@@ -232,14 +232,6 @@ If you discover a security vulnerability, please do not publish exploit details,
 ## 📜 License
 
 This project is distributed under the [MIT License](LICENSE).
-
-## 🌟 The people behind StarLab
-
-Built with curiosity and care by the StarLab team:
-
-- Annsu Choudhary
-- Devanshi Singh
-- Esha Jha
   
 <br clear="left">
 
