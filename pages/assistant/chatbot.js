@@ -66,3 +66,41 @@ sendButton.addEventListener("click", sendMessage);
 userInput.addEventListener("keypress", function (e) {
     if (e.key === "Enter") sendMessage();
 });
+
+
+
+// Export the visible chat as a text file, without sending it anywhere
+const exportButton = document.getElementById("export-btn");
+
+function getVisibleMessages() {
+    return Array.from(chatContainer.querySelectorAll(".message")).map((element) => {
+        // Hide "Read More" briefly so its label isn't exported
+        const readMore = element.querySelector(".read-more-btn");
+        if (readMore) readMore.style.display = "none";
+        const text = element.innerText;
+        if (readMore) readMore.style.display = "";
+
+        return {
+            sender: element.classList.contains("user") ? "user" : "bot",
+            text
+        };
+    });
+}
+
+function exportChat() {
+    const transcript = buildTranscript(getVisibleMessages());
+
+    if (!transcript) {
+        alert("There is nothing to export yet. Ask a question first.");
+        return;
+    }
+
+    const blob = new Blob([transcript], { type: "text/plain;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "starlab-chat.txt";
+    link.click();
+    URL.revokeObjectURL(link.href);
+}
+
+exportButton.addEventListener("click", exportChat);
