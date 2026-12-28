@@ -261,6 +261,82 @@ body::before {
   transform: scale(1.05);
 }
 
+/* Subject Quick Links */
+.subject-shortcuts {
+  background: linear-gradient(180deg, rgba(7, 11, 35, 0.92), #070b23);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.subject-shortcuts-heading {
+  font-size: 2rem;
+  color: #38bdf8;
+  text-shadow: 0 0 10px #00f0ff;
+  margin-bottom: 0.5rem;
+}
+
+.subject-shortcuts-intro {
+  color: #cbd5e1;
+  margin: 0 auto 2rem;
+  max-width: 600px;
+}
+
+.subject-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.subject-grid li {
+  display: flex;
+  min-width: 0;
+}
+
+.subject-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  width: 100%;
+  min-width: 0;
+  padding: 1.25rem 1rem;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 1rem;
+  background-color: rgba(30, 41, 59, 0.8);
+  color: #f8fafc;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subject-card i {
+  font-size: 1.75rem;
+  color: #38bdf8;
+}
+
+.subject-card:hover {
+  transform: translateY(-3px);
+  background-color: #1b2050;
+  border-color: #38bdf8;
+  box-shadow: 0 0 18px rgba(14, 165, 233, 0.35);
+}
+
+.subject-card:hover i,
+.subject-card:focus-visible i {
+  color: #0ff;
+}
+
+.subject-card:focus-visible {
+  outline: 2px solid #0ff;
+  outline-offset: 3px;
+  border-color: #38bdf8;
+}
+
 /* Daily Facts Section */
 .fact-section {
   background-color: #070b23;
@@ -413,6 +489,23 @@ footer .credit {
     text-align: center;
   }
 
+  .subject-shortcuts {
+    padding: 2.5rem 1rem;
+  }
+
+  .subject-shortcuts-heading {
+    font-size: 1.75rem;
+  }
+
+  .subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .subject-card {
+    padding: 1rem 0.75rem;
+  }
+
   .fact-section {
     padding: 1.5rem 1rem;
   }
@@ -432,6 +525,24 @@ footer .credit {
     padding: 15px;
   }
 
+  .subject-shortcuts {
+    padding: 2rem 0.85rem;
+  }
+
+  .subject-grid {
+    gap: 0.75rem;
+  }
+
+  .subject-card {
+    gap: 0.5rem;
+    padding: 0.9rem 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  .subject-card i {
+    font-size: 1.5rem;
+  }
+
   .fact-text {
     font-size: 0.95rem;
   }
@@ -447,6 +558,16 @@ footer .credit {
 
   footer .credit {
     font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .subject-card {
+    transition: none;
+  }
+
+  .subject-card:hover {
+    transform: none;
   }
 }
 
