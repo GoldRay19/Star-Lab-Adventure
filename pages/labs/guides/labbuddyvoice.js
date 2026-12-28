@@ -137,17 +137,12 @@
           body: JSON.stringify({ prompt: userText }),
         });
 
-        const data = await response.json();
-        console.log(data);
+        const data = await response.json().catch(() => null);
+        const answer = response.ok ? data?.text : data?.error;
 
-        let reply = "Sorry, I couldn’t get a response.";
-        if (data?.candidates?.[0]?.content?.parts?.[0]?.text) {
-          reply = data.candidates[0].content.parts[0].text;
-        }
-
-        speakAssistant(reply);
+        speakAssistant(typeof answer === "string" ? answer : "Sorry, I couldn’t get a response.");
       } catch (err) {
-        console.error(err);
+        console.error("Lab buddy request failed:", err.name);
         speakAssistant("Error contacting the AI service.");
       }
     }
