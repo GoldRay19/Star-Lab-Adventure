@@ -112,3 +112,41 @@ body {
 .read-more-btn:hover {
     background: #1d4ed8;
 }
+
+
+/* ===== Export button ===== */
+.chat-actions {
+    display: flex;
+    justify-content: flex-end;
+    padding: 8px 12px;
+    border-top: 1px solid #334155;
+}
+
+.chat-actions button {
+    background: transparent;
+    color: #a5f3fc;
+    border: 1px solid #a5f3fc;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.chat-actions button:hover {
+    background: #334155;
+}
+
+.chat-actions button:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 2px;
+}
+
+/* Keep the chat inside narrow screens */
+.chat-container {
+    max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .chat-box {
+        scroll-behavior: auto;
+    }
+}
