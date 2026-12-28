@@ -174,6 +174,14 @@ vercel dev
 
 Open the local URL printed by Vercel. StarLab uses Vercel API routes, so run it through `vercel dev` rather than opening `index.html` directly.
 
+### 5. Run the tests
+
+The tests of the assistant route need Node.js 22 or newer and no packages:
+
+```bash
+node --test
+```
+
 ### 🔒 Configuration and security notes
 
 - Never commit `.env.local`, populated environment files, API keys or service-account credentials.
